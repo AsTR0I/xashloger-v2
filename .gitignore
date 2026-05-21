@@ -1,0 +1,11 @@
+.DS_Store
+docs
+src/tmp
+src/logs
+src/resources/media/*
+src/resources/public/*
+src/resources/storage/*
+public
+src/storage/
+tmp
+vendor
