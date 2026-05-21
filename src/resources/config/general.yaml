@@ -1,0 +1,41 @@
+sip:
+    bind_host: "0.0.0.0"
+    bind_port: 5060
+    allowed_ipv4:
+        # - "127.0.0.1"
+    options_enabled: true
+    user_agent_name: "Cocobri MVNO Proxy"
+
+web:
+    enabled: true
+    bind_host: "0.0.0.0"
+    bind_port: 8080
+    allowed_ipv4:
+        - "127.0.0.1"
+
+logging:
+    log_level: "info"
+    log_retention_days: 7
+
+mail:
+    enabled: false
+    host: "smtp.example.local"
+    port: 1025
+    username: ""
+    password: ""
+
+    from:
+        address: "noreply@cocobri.local"
+        name: "Cocobri MVNO Proxy"
+
+    to:
+        address: "dev@cocobri.local"
+        name: "dev"
+
+    exception:
+        enabled: false
+        from: "noreply@cocobri.local"
+        to:
+            - "test@cocobri.local"
+            - "dev@cocobri.local"
+        subject: "Cocobri MVNO Proxy exception"
