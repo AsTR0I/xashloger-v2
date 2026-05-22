@@ -1,7 +1,7 @@
 package config
 
 type Config struct {
-	SIP     SIPConfig     `yaml:"sip"`
+	SIP     SIPConfig     `yaml:"app"`
 	Web     WebConfig     `yaml:"web"`
 	Mail    MailConfig    `json:"mail" yaml:"mail"`
 	Logging LoggingConfig `yaml:"logging"`

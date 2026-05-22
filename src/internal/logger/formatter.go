@@ -22,6 +22,7 @@ func formatRecord(r slog.Record, color bool) string {
 
 	ctx := ""
 	callID := ""
+	component := ""
 
 	var attrs []string
 
@@ -33,6 +34,12 @@ func formatRecord(r slog.Record, color bool) string {
 
 		// case "call_id":
 		// 	callID = fmt.Sprintf("[call_id=%v] ", a.Value)
+
+		case "component":
+			component = strings.ToUpper(a.Value.String())
+			if color {
+				component = colorizeComponent(component)
+			}
 
 		default:
 			attrs = append(
@@ -50,6 +57,12 @@ func formatRecord(r slog.Record, color bool) string {
 	builder.WriteString("[")
 	builder.WriteString(level)
 	builder.WriteString("] ")
+
+	if component != "" {
+		builder.WriteString("[")
+		builder.WriteString(component)
+		builder.WriteString("] ")
+	}
 
 	builder.WriteString(r.Message)
 

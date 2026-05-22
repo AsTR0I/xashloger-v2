@@ -6,6 +6,6 @@ src/resources/media/*
 src/resources/public/*
 src/resources/storage/*
 public
-src/storage/
+ /storage/
 tmp
 vendor

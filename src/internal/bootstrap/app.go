@@ -5,16 +5,17 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/domain/port"
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/config"
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/memory"
+	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/metrics"
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/logger"
+	"github.com/lazutotchkin/CocobriMVNOProxy/internal/state"
 )
 
 type App struct {
-	Config   *config.Config
-	Logger   *slog.Logger
-	Counters port.CounterStore
+	Config *config.Config
+	Logger *slog.Logger
+	State  *state.AppState
 }
 
 func New() (*App, error) {
@@ -39,10 +40,20 @@ func New() (*App, error) {
 		return nil, err
 	}
 
+	counterStore := memory.NewCounterStore()
+	appInfoStore := memory.NewAppInfoStore()
+
+	counterMetrics := metrics.NewCounter(counterStore, logger)
+
+	state := &state.AppState{
+		Counters: counterMetrics,
+		AppInfo:  appInfoStore,
+	}
+
 	return &App{
-		Config:   cfg,
-		Logger:   logger,
-		Counters: memory.NewCounterStore(),
+		Config: cfg,
+		Logger: logger,
+		State:  state,
 	}, nil
 }
 

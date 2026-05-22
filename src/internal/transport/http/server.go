@@ -9,6 +9,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/config"
+	"github.com/lazutotchkin/CocobriMVNOProxy/internal/state"
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/transport/http/middleware"
 )
 
@@ -18,18 +19,21 @@ type Server struct {
 
 	engine *gin.Engine
 	server *http.Server
+	state  *state.AppState
 }
 
 func New(
 	cfg config.WebConfig,
 	logger *slog.Logger,
+	state *state.AppState,
 ) *Server {
 	engine := gin.New()
 
 	s := &Server{
 		cfg:    cfg,
-		logger: logger.With("transport", "http"),
+		logger: logger.With(slog.String("component", "web")),
 		engine: engine,
+		state:  state,
 	}
 
 	s.routes()

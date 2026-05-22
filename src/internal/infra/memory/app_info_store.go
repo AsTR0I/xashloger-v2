@@ -1,0 +1,40 @@
+package memory
+
+import (
+	"sync"
+)
+
+type AppInfoStore struct {
+	mu   sync.RWMutex
+	data map[string]string
+}
+
+func NewAppInfoStore() *AppInfoStore {
+	return &AppInfoStore{
+		data: make(map[string]string),
+	}
+}
+
+func (s *AppInfoStore) Set(key, value string) {
+	s.mu.Lock()
+	defer s.mu.Unlock()
+	s.data[key] = value
+}
+
+func (s *AppInfoStore) Get(key string) (string, bool) {
+	s.mu.RLock()
+	defer s.mu.RUnlock()
+	v, ok := s.data[key]
+	return v, ok
+}
+
+func (s *AppInfoStore) GetAll() map[string]string {
+	s.mu.RLock()
+	defer s.mu.RUnlock()
+
+	copy := make(map[string]string, len(s.data))
+	for k, v := range s.data {
+		copy[k] = v
+	}
+	return copy
+}

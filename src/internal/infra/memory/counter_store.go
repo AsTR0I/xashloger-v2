@@ -17,7 +17,7 @@ func NewCounterStore() *CounterStore {
 	}
 }
 
-func (s *CounterStore) Inc(_ context.Context, key string, delta int64) (int64, error) {
+func (s *CounterStore) Inc(ctx context.Context, key string, delta int64) (int64, error) {
 	if key == "" {
 		return 0, fmt.Errorf("counter key cannot be empty")
 	}
@@ -29,7 +29,7 @@ func (s *CounterStore) Inc(_ context.Context, key string, delta int64) (int64, e
 	return s.counters[key], nil
 }
 
-func (s *CounterStore) Get(_ context.Context, key string) (int64, bool, error) {
+func (s *CounterStore) Get(ctx context.Context, key string) (int64, bool, error) {
 	if key == "" {
 		return 0, false, fmt.Errorf("counter key cannot be empty")
 	}

@@ -29,6 +29,7 @@ func main() {
 		httpServer := httptransport.New(
 			app.Config.Web,
 			app.Logger,
+			app.State,
 		)
 
 		runtime.Add(httpServer)
@@ -37,6 +38,7 @@ func main() {
 	sipServer := siptransport.New(
 		app.Config.SIP,
 		app.Logger,
+		app.State,
 	)
 	runtime.Add(sipServer)
 

@@ -1,4 +1,4 @@
-sip:
+app:
     bind_host: "0.0.0.0"
     bind_port: 5060
     allowed_ipv4:
@@ -14,7 +14,7 @@ web:
         - "127.0.0.1"
 
 logging:
-    log_level: "info"
+    log_level: "debug"
     log_retention_days: 7
 
 mail:

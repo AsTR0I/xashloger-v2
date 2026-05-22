@@ -1,0 +1,613 @@
+2026-05-21 15:57:59 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 15:57:59 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:00:39 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:00:39 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:00:47 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:00:47 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:01:07 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:01:07 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:01:58 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:01:58 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:02:28 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:02:28 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:02:29 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:02:29 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:03:31 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:03:31 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:03:44 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:03:44 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:03:49 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:03:49 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:03:55 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:03:55 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:04:13 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:04:13 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:05:09 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:05:09 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:05:16 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:05:16 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:07:50 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:07:50 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:07:51 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:07:51 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:07:55 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:07:55 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:08:26 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:08:26 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:08:33 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:08:33 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:08:39 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:08:39 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:08:48 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:08:48 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:08:52 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:08:52 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:08:54 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:08:54 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:08:55 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:08:55 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:09:57 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:09:57 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:10:03 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:10:03 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:10:19 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:10:19 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:10:41 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:10:41 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:11:05 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:11:05 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:11:06 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:11:06 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:11:10 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:11:10 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:11:31 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:11:31 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:11:43 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:11:43 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:13:14 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:13:14 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:26:37 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:26:37 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:26:39 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:26:39 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:27:00 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:27:00 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:51:45 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:51:45 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:51:49 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:51:49 [INFO] sip request transport=sip call_id=38f08de615bc448fbc04eced2c980997 method=REGISTER source=192.168.0.25:55795 latency=570.083µs
+2026-05-21 16:51:53 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:51:53 [INFO] sip request transport=sip call_id=a4b213861bd04822be7060ffcd93bea8 method=INVITE source=192.168.0.25:55795 latency=583ns
+2026-05-21 16:53:34 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:53:34 [INFO] sip request transport=sip call_id=3bfb4dc54fe341ec82f092bc8cec7d33 method=INVITE source=192.168.0.25:55795 latency=625ns
+2026-05-21 16:53:35 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:53:35 [INFO] sip request transport=sip call_id=3bfb4dc54fe341ec82f092bc8cec7d33 method=INVITE source=192.168.0.25:55795 latency=791ns
+2026-05-21 16:53:36 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:53:36 [INFO] sip request transport=sip call_id=3bfb4dc54fe341ec82f092bc8cec7d33 method=INVITE source=192.168.0.25:55795 latency=709ns
+2026-05-21 16:53:38 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:53:38 [INFO] sip request transport=sip call_id=3bfb4dc54fe341ec82f092bc8cec7d33 method=INVITE source=192.168.0.25:55795 latency=917ns
+2026-05-21 16:53:42 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:53:42 [INFO] sip request transport=sip call_id=3bfb4dc54fe341ec82f092bc8cec7d33 method=INVITE source=192.168.0.25:55795 latency=958ns
+2026-05-21 16:53:50 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:53:50 [INFO] sip request transport=sip call_id=3bfb4dc54fe341ec82f092bc8cec7d33 method=INVITE source=192.168.0.25:55795 latency=791ns
+2026-05-21 16:54:06 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:54:06 [INFO] sip request transport=sip call_id=3bfb4dc54fe341ec82f092bc8cec7d33 method=INVITE source=192.168.0.25:55795 latency=792ns
+2026-05-21 16:54:24 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:54:24 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:54:26 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:54:26 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795
+2026-05-21 16:54:26 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795 latency=167.875µs
+2026-05-21 16:54:26 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:54:26 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795
+2026-05-21 16:54:26 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795 latency=209.625µs
+2026-05-21 16:54:27 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:54:27 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795
+2026-05-21 16:54:27 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795 latency=101.459µs
+2026-05-21 16:54:29 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:54:29 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795
+2026-05-21 16:54:29 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795 latency=106.875µs
+2026-05-21 16:54:33 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:54:33 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795
+2026-05-21 16:54:33 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795 latency=22.625µs
+2026-05-21 16:54:39 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:54:39 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:54:41 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:54:41 [INFO] sip request received transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795
+2026-05-21 16:54:41 [INFO] sip request transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795 latency=178.708µs
+2026-05-21 16:54:44 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:54:44 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:54:56 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:54:56 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:54:57 [WARN] blocked by ip firewall transport=sip ip=192.168.0.25
+2026-05-21 16:54:57 [INFO] sip request received transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795
+2026-05-21 16:54:57 [INFO] sip request processed transport=sip call_id=1fa95a077052458f9bf2e7a07b2ced9c method=INVITE source=192.168.0.25:55795 latency=39.833µs
+2026-05-21 16:55:31 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:55:31 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 16:55:34 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 16:55:34 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:03:10 [INFO] http request transport=http request_id=0845ccfe-714e-49a1-8ef1-0dbf91179fe1 transport=http method=GET path=/favicon.ico status=404 ip=127.0.0.1 latency=6.083µs
+2026-05-21 17:03:30 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:03:30 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:03:31 [INFO] http request transport=http request_id=df56179a-482b-4941-8d3e-4857e8068cd2 transport=http method=GET path=/favicon.ico status=403 ip=::1 latency=121.709µs
+2026-05-21 17:03:39 [INFO] http request transport=http request_id=69a90ee3-ca38-417f-9f71-f0825ac3ba4a transport=http method=GET path=/.well-known/appspecific/com.chrome.devtools.json status=403 ip=::1 latency=28.083µs
+2026-05-21 17:03:41 [INFO] http request transport=http request_id=09c61e50-e12d-4164-8ec4-23c2fc16db33 transport=http method=GET path=/.well-known/appspecific/com.chrome.devtools.json status=403 ip=::1 latency=16.917µs
+2026-05-21 17:03:41 [INFO] http request transport=http request_id=189b5734-de3f-479e-8578-ce2a7c12e283 transport=http method=GET path=/favicon.ico status=403 ip=::1 latency=15.958µs
+2026-05-21 17:03:48 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:03:48 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:06:03 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:06:03 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:06:15 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:06:15 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:07:07 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:07:07 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:07:28 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:07:28 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:08:10 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:08:10 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:08:43 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:08:43 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:08:50 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:08:50 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:09:00 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:09:00 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:09:00 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:09:00 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:10:17 [INFO] http request transport=http request_id=ea0c4db9-c1e7-45de-b390-90ad6168519d transport=http method=GET path=/.well-known/appspecific/com.chrome.devtools.json status=403 ip=::1 latency=100.042µs
+2026-05-21 17:10:17 [INFO] http request transport=http request_id=6f0c524e-ac8f-42e6-ba1e-5242e58c51ce transport=http method=GET path=/favicon.ico status=403 ip=::1 latency=16.542µs
+2026-05-21 17:10:17 [INFO] http request transport=http request_id=386b9367-4ca9-4a1a-b2b5-25380094c398 transport=http method=GET path=/.well-known/appspecific/com.chrome.devtools.json status=403 ip=::1 latency=17.084µs
+2026-05-21 17:10:18 [INFO] http request transport=http request_id=b131c419-e4f4-48df-bc99-8e6c90f27017 transport=http method=GET path=/favicon.ico status=403 ip=::1 latency=17.958µs
+2026-05-21 17:10:18 [INFO] http request transport=http request_id=85cdd75a-6218-45a1-a16b-62cbe08c5ea4 transport=http method=GET path=/.well-known/appspecific/com.chrome.devtools.json status=403 ip=::1 latency=21.875µs
+2026-05-21 17:10:18 [INFO] http request transport=http request_id=81df123a-cce2-4210-89d9-09544cbe041e transport=http method=GET path=/favicon.ico status=403 ip=::1 latency=17.833µs
+2026-05-21 17:10:18 [INFO] http request transport=http request_id=bb33312f-f585-42f5-b8ce-c85da0638e48 transport=http method=GET path=/.well-known/appspecific/com.chrome.devtools.json status=403 ip=::1 latency=16.334µs
+2026-05-21 17:10:18 [INFO] http request transport=http request_id=97a5d34e-8ebb-4866-8b42-82034b4c7aa6 transport=http method=GET path=/favicon.ico status=403 ip=::1 latency=15.5µs
+2026-05-21 17:10:32 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:10:32 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:11:28 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:11:28 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:11:34 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:11:34 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:11:43 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:11:43 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:11:45 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:11:45 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:11:48 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:11:48 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:11:59 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:11:59 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:12:03 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:12:03 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:12:16 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:12:16 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:12:25 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:12:25 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:12:37 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:12:37 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:12:48 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:12:48 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:12:50 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:12:50 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:13:04 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:13:04 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:13:10 [INFO] sip request received transport=sip call_id=f986d64d18a347ed939aef7b4c751cc2 method=INVITE source=192.168.0.25:55795
+2026-05-21 17:13:10 [INFO] sip request processed transport=sip call_id=f986d64d18a347ed939aef7b4c751cc2 method=INVITE source=192.168.0.25:55795 latency=1.0315ms
+2026-05-21 17:14:49 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:14:49 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:14:55 [INFO] sip request received transport=sip call_id=85d4966e5afc42f5b8a01cfcef0dfede method=INVITE source=192.168.0.25:55795
+2026-05-21 17:14:55 [INFO] sip request processed transport=sip call_id=85d4966e5afc42f5b8a01cfcef0dfede method=INVITE source=192.168.0.25:55795 latency=1.207042ms
+2026-05-21 17:16:49 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:16:49 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:22:20 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:22:20 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:22:40 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:22:40 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:23:26 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:23:26 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:23:30 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:23:30 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:23:34 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:23:34 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:23:36 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:23:36 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:23:44 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:23:44 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:23:59 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:23:59 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:24:12 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:24:12 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:26:46 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:26:46 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:26:50 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:26:50 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:27:04 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:27:04 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:02 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:02 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:06 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:06 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:15 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:15 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:17 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:17 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:18 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:18 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:25 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:25 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:27 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:27 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:48 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:48 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:29:50 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:29:50 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:30:31 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:30:31 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:51:12 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:51:12 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:51:25 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:51:25 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:51:32 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:51:32 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:51:37 [INFO] sip request received transport=sip call_id=d367b4e8a0204ff78a00d963e848c3da method=INVITE source=192.168.0.25:55795
+2026-05-21 17:51:37 [INFO] sip request processed transport=sip call_id=d367b4e8a0204ff78a00d963e848c3da method=INVITE source=192.168.0.25:55795 latency=981.125µs
+2026-05-21 17:52:31 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:52:31 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:52:35 [INFO] sip request received transport=sip call_id=365aae6164ec4cb79e92b54dc39da580 method=INVITE source=192.168.0.25:55795
+2026-05-21 17:52:35 [INFO] sip request processed transport=sip call_id=365aae6164ec4cb79e92b54dc39da580 method=INVITE source=192.168.0.25:55795 latency=791.375µs
+2026-05-21 17:52:52 [INFO] http shutdown started transport=http
+2026-05-21 17:52:52 [INFO] http shutdown completed transport=http
+2026-05-21 17:57:32 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 17:57:32 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 17:57:37 [INFO] sip request received transport=sip call_id=ffdc103ee5c341048430508d96438bab method=INVITE source=192.168.0.25:55795
+2026-05-21 17:57:37 [INFO] sip request processed transport=sip call_id=ffdc103ee5c341048430508d96438bab method=INVITE source=192.168.0.25:55795 latency=1.005042ms
+2026-05-21 17:58:20 [INFO] http shutdown started transport=http
+2026-05-21 17:58:20 [INFO] http shutdown completed transport=http
+2026-05-21 20:03:17 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:03:17 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:03:32 [INFO] sip request received transport=sip call_id=077f7d22bead4444a7532cdbd5905a08 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:03:32 [INFO] received invite transport=sip call_id=077f7d22bead4444a7532cdbd5905a08 from=sip:1001@65000.65.cocobri.tel to=sip:555@65000.65.cocobri.tel contact=sip:1001@192.168.0.25:55795;ob
+2026-05-21 20:03:32 [INFO] sip request processed transport=sip call_id=077f7d22bead4444a7532cdbd5905a08 method=INVITE source=192.168.0.25:55795 latency=907.708µs
+2026-05-21 20:04:00 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:04:00 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:04:01 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:04:01 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:04:05 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:04:05 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:04:19 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:04:19 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:04:25 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:04:25 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:04:28 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:04:28 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:04:33 [INFO] sip request received transport=sip call_id=d5bc6f29c4f04f22aff7bd9c54e19138 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:04:33 [INFO] received invite transport=sip call_id=d5bc6f29c4f04f22aff7bd9c54e19138 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob
+2026-05-21 20:04:33 [INFO] sip request processed transport=sip call_id=d5bc6f29c4f04f22aff7bd9c54e19138 method=INVITE source=192.168.0.25:55795 latency=860.459µs
+2026-05-21 20:04:52 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:04:52 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:04:55 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:04:55 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:05:01 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:05:01 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:05:03 [INFO] sip request received transport=sip call_id=f19008e085c2471d8e5f00c793e8181e method=INVITE source=192.168.0.25:55795
+2026-05-21 20:05:03 [INFO] received invite transport=sip call_id=f19008e085c2471d8e5f00c793e8181e from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795
+2026-05-21 20:05:03 [INFO] sip request processed transport=sip call_id=f19008e085c2471d8e5f00c793e8181e method=INVITE source=192.168.0.25:55795 latency=763.25µs
+2026-05-21 20:05:18 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:05:18 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:05:31 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:05:31 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:05:44 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:05:44 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:05:49 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:05:49 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:05:52 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:05:52 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:06:01 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:06:01 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:06:03 [INFO] sip request received transport=sip call_id=5089d967513842cd8da1279542c796a2 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:06:03 [INFO] received invite transport=sip call_id=5089d967513842cd8da1279542c796a2 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:06:03 [INFO] sip request processed transport=sip call_id=5089d967513842cd8da1279542c796a2 method=INVITE source=192.168.0.25:55795 latency=1.198291ms
+2026-05-21 20:06:54 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:06:54 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:06:59 [INFO] sip request received transport=sip call_id=856b46703f0b42308855ff3db37e92ca method=INVITE source=192.168.0.25:55795
+2026-05-21 20:06:59 [INFO] received invite transport=sip call_id=856b46703f0b42308855ff3db37e92ca from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:06:59 [INFO] sip request processed transport=sip call_id=856b46703f0b42308855ff3db37e92ca method=INVITE source=192.168.0.25:55795 latency=957.25µs
+2026-05-21 20:07:25 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:07:25 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:07:27 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:07:27 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:07:29 [INFO] sip request received transport=sip call_id=47bd2ac53f714b2b879f651cc618a792 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:07:29 [INFO] received invite transport=sip call_id=47bd2ac53f714b2b879f651cc618a792 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:07:29 [INFO] sip request processed transport=sip call_id=47bd2ac53f714b2b879f651cc618a792 method=INVITE source=192.168.0.25:55795 latency=1.21825ms
+2026-05-21 20:07:38 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:07:38 [INFO] sip started transport=sip addr=0.0.0.0:5060
+2026-05-21 20:07:39 [INFO] sip request received transport=sip call_id=695d1614cb5944d5a1039d35b244d7ea method=INVITE source=192.168.0.25:55795
+2026-05-21 20:07:39 [INFO] received invite transport=sip call_id=695d1614cb5944d5a1039d35b244d7ea from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:07:39 [INFO] sip request processed transport=sip call_id=695d1614cb5944d5a1039d35b244d7ea method=INVITE source=192.168.0.25:55795 latency=982.208µs
+2026-05-21 20:07:43 [INFO] sip request received transport=sip call_id=894b025ce5354582aad3cc2f4f6db37f method=INVITE source=192.168.0.25:55795
+2026-05-21 20:07:43 [INFO] received invite transport=sip call_id=894b025ce5354582aad3cc2f4f6db37f from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:07:43 [INFO] sip request processed transport=sip call_id=894b025ce5354582aad3cc2f4f6db37f method=INVITE source=192.168.0.25:55795 latency=324.417µs
+2026-05-21 20:07:59 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:07:59 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:09:11 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:09:11 [INFO] sip started !BADKEY=[sip] addr=0.0.0.0:5060
+2026-05-21 20:09:11 [INFO] sip request received !BADKEY=[sip] call_id=56c18d76be9a4685864d1d13252778be method=INVITE source=192.168.0.25:55795
+2026-05-21 20:09:11 [INFO] received invite !BADKEY=[sip] call_id=56c18d76be9a4685864d1d13252778be from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:09:11 [INFO] sip request processed !BADKEY=[sip] call_id=56c18d76be9a4685864d1d13252778be method=INVITE source=192.168.0.25:55795 latency=988.041µs
+2026-05-21 20:09:34 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:09:34 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:09:35 [INFO] sip request received call_id=b8379112e31440088afc111c1c00c877 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:09:35 [INFO] received invite call_id=b8379112e31440088afc111c1c00c877 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:09:35 [INFO] sip request processed call_id=b8379112e31440088afc111c1c00c877 method=INVITE source=192.168.0.25:55795 latency=1.475917ms
+2026-05-21 20:12:19 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:12:19 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:12:20 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:12:20 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:12:24 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:12:24 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:12:50 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:12:50 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:13:09 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:13:09 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:13:15 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:13:15 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:13:26 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:13:26 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:13:46 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:13:46 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:13:51 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:13:51 [INFO] sip started addr=0.0.0.0:5060
+2026-05-21 20:13:53 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:13:53 [INFO]  [SIP_SERVER]sip started addr=0.0.0.0:5060
+2026-05-21 20:13:57 [INFO]  [SIP_SERVER]sip request received call_id=d1cafd1b56274deb87e28a99d4be4a70 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:13:57 [INFO]  [SIP_SERVER]received invite call_id=d1cafd1b56274deb87e28a99d4be4a70 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:13:57 [INFO]  [SIP_SERVER]sip request processed call_id=d1cafd1b56274deb87e28a99d4be4a70 method=INVITE source=192.168.0.25:55795 latency=1.301792ms
+2026-05-21 20:14:10 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:14:10 [INFO]  [SIP]sip started addr=0.0.0.0:5060
+2026-05-21 20:14:21 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:14:21 [INFO]  [SIP]sip started addr=0.0.0.0:5060
+2026-05-21 20:14:27 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:14:27 [INFO] [SIP]sip started addr=0.0.0.0:5060
+2026-05-21 20:14:39 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:14:39 [INFO] [SIP]sip started addr=0.0.0.0:5060
+2026-05-21 20:14:48 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:14:48 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:17:14 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:17:14 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:17:42 [INFO] http started transport=http addr=0.0.0.0:8080
+2026-05-21 20:17:42 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:17:55 [INFO] [SIP] sip request received call_id=3e8924e507604716a26af48fc4ab8e66 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:17:55 [INFO] [SIP] received invite call_id=3e8924e507604716a26af48fc4ab8e66 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:17:55 [INFO] [SIP] sip request processed call_id=3e8924e507604716a26af48fc4ab8e66 method=INVITE source=192.168.0.25:55795 latency=1.135292ms
+2026-05-21 20:18:01 [INFO] http request transport=http request_id=1f098fdb-454f-4283-87e5-3ef17a2c2453 transport=http method=GET path=/ status=404 ip=127.0.0.1 latency=9.541µs
+2026-05-21 20:18:26 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:18:26 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:18:36 [INFO] [WEB] http request request_id=9cb96717-cfbf-4c1f-aa32-293ec3f5fb79 transport=http method=GET path=/ status=404 ip=127.0.0.1 latency=9.791µs
+2026-05-21 20:18:36 [INFO] [WEB] http request request_id=4f15bf0e-c3d3-4ac4-b466-d6515c43c171 transport=http method=GET path=/ status=404 ip=127.0.0.1 latency=8.166µs
+2026-05-21 20:18:36 [INFO] [WEB] http request request_id=592edcce-18b8-45d4-a37f-35886bfadd98 transport=http method=GET path=/ status=404 ip=127.0.0.1 latency=13.084µs
+2026-05-21 20:21:03 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:21:03 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:21:04 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:21:04 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:21:07 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:21:07 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:21:14 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:21:14 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:26:50 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:26:50 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:26:50 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:26:50 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:26:54 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:26:54 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:27:13 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:27:13 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:27:20 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:27:20 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:27:30 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:27:30 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:27:41 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:27:41 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:28:21 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:28:21 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:29:02 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:29:02 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:29:03 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:29:03 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:29:14 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:29:14 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:29:28 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:29:28 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:29:42 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:29:42 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:29:48 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:29:48 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:31:07 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:31:07 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:31:15 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:31:15 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:31:25 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:31:25 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:31:33 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:31:33 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:31:55 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:31:55 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:31:57 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:31:57 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:32:03 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:32:03 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:32:05 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:32:05 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:32:17 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:32:17 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:32:26 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:32:26 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:33:06 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:33:06 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:33:18 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:33:18 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:33:29 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:33:29 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:33:43 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:33:43 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:33:49 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:33:49 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:34:26 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:34:26 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:34:29 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:34:29 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:34:37 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:34:37 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:34:43 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:34:43 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:34:50 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:34:50 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:34:56 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:34:56 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:35:35 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:35:35 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:36:00 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:36:00 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:36:03 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:36:03 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:36:13 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:36:13 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:36:18 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:36:18 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:36:22 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:36:22 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:36:35 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:36:35 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:36:48 [INFO] [SIP] sip request received call_id=5b6b373d9d464afe83e7c4929455bf33 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:36:48 [INFO] [SIP] received invite call_id=5b6b373d9d464afe83e7c4929455bf33 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:777@65000.65.cocobri.tel to_user=777 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:36:48 [INFO] [SIP] invite counter incremented counter_key=invites new_value=1
+2026-05-21 20:36:48 [INFO] [SIP] sip request processed call_id=5b6b373d9d464afe83e7c4929455bf33 method=INVITE source=192.168.0.25:55795 latency=1.532041ms
+2026-05-21 20:36:56 [INFO] [SIP] sip request received call_id=5d19d1800f3c419983537147751f8144 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:36:56 [INFO] [SIP] received invite call_id=5d19d1800f3c419983537147751f8144 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:777@65000.65.cocobri.tel to_user=777 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:36:56 [INFO] [SIP] invite counter incremented counter_key=invites new_value=2
+2026-05-21 20:36:56 [INFO] [SIP] sip request processed call_id=5d19d1800f3c419983537147751f8144 method=INVITE source=192.168.0.25:55795 latency=1.052875ms
+2026-05-21 20:36:59 [INFO] [SIP] sip request received call_id=e0dd11685c89439b85afeb1b778097f7 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:36:59 [INFO] [SIP] received invite call_id=e0dd11685c89439b85afeb1b778097f7 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:88888@65000.65.cocobri.tel to_user=88888 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:36:59 [INFO] [SIP] invite counter incremented counter_key=invites new_value=3
+2026-05-21 20:36:59 [INFO] [SIP] sip request processed call_id=e0dd11685c89439b85afeb1b778097f7 method=INVITE source=192.168.0.25:55795 latency=1.158583ms
+2026-05-21 20:37:56 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:37:56 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:38:08 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:38:08 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:38:31 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:38:31 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:38:53 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:38:53 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:39:09 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:39:09 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:39:41 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:39:41 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:39:51 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:39:51 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:40:04 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:40:04 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:40:20 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:40:20 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:40:27 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:40:27 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:40:38 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:40:38 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:40:54 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:40:54 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:41:05 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:41:05 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:41:56 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:41:56 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:42:16 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:42:16 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:43:27 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:43:27 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:43:28 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:43:28 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:43:32 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:43:32 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:44:12 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:44:12 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:44:22 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:44:22 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:46:51 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:46:51 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:47:10 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:47:10 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:48:02 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:48:02 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:48:09 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:48:09 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:48:46 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:48:46 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:49:09 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:49:09 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:49:10 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:49:10 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:49:18 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:49:18 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:49:23 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:49:23 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:49:37 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:49:37 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:49:47 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:49:47 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:50:11 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:50:11 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:50:15 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:50:15 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:50:18 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:50:18 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:50:23 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:50:23 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:50:26 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:50:26 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:50:32 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:50:32 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:51:15 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:51:15 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:51:33 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:51:33 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:51:39 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:51:39 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:51:43 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:51:43 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:51:59 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:51:59 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:52:17 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:52:17 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:52:25 [INFO] [SIP] sip request received call_id=53168cffa84c424b85f501d7d0006f27 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:52:25 [INFO] [SIP] received invite call_id=53168cffa84c424b85f501d7d0006f27 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:52:25 [INFO] [SIP] invite counter incremented counter_key=invites new_value=1
+2026-05-21 20:52:25 [INFO] [SIP] sip request processed call_id=53168cffa84c424b85f501d7d0006f27 method=INVITE source=192.168.0.25:55795 latency=1.423541ms
+2026-05-21 20:52:27 [INFO] [SIP] sip request received call_id=7074a7d0f0a04ff388dda4c5dbf5dc05 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:52:27 [INFO] [SIP] received invite call_id=7074a7d0f0a04ff388dda4c5dbf5dc05 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:888@65000.65.cocobri.tel to_user=888 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:52:27 [INFO] [SIP] invite counter incremented counter_key=invites new_value=2
+2026-05-21 20:52:27 [INFO] [SIP] sip request processed call_id=7074a7d0f0a04ff388dda4c5dbf5dc05 method=INVITE source=192.168.0.25:55795 latency=1.061708ms
+2026-05-21 20:53:43 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:53:43 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:53:48 [INFO] [SIP] sip request received call_id=3ec2c5d871e64543a9ff65429bcb040a method=INVITE source=192.168.0.25:55795
+2026-05-21 20:53:48 [INFO] [SIP] received invite call_id=3ec2c5d871e64543a9ff65429bcb040a from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:53:48 [INFO] [SIP] sip request processed call_id=3ec2c5d871e64543a9ff65429bcb040a method=INVITE source=192.168.0.25:55795 latency=1.387875ms
+2026-05-21 20:54:32 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:54:32 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:54:41 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:54:41 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:55:10 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:55:10 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:55:32 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:55:32 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:55:37 [INFO] [SIP] sip request received call_id=a446508ba4ae466ebb5e1c65b54da830 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:55:37 [INFO] [SIP] received invite call_id=a446508ba4ae466ebb5e1c65b54da830 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:55:37 [INFO] [SIP] sip request processed call_id=a446508ba4ae466ebb5e1c65b54da830 method=INVITE source=192.168.0.25:55795 latency=1.338ms
+2026-05-21 20:55:39 [INFO] [SIP] sip request received call_id=af66cdd100fe4e3b8bd5203e1ed6c627 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:55:39 [INFO] [SIP] received invite call_id=af66cdd100fe4e3b8bd5203e1ed6c627 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:55:39 [INFO] [SIP] sip request processed call_id=af66cdd100fe4e3b8bd5203e1ed6c627 method=INVITE source=192.168.0.25:55795 latency=901.833µs
+2026-05-21 20:55:48 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:55:48 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:56:49 [INFO] [WEB] http started addr=0.0.0.0:8080
+2026-05-21 20:56:49 [INFO] [SIP] sip started addr=0.0.0.0:5060
+2026-05-21 20:56:55 [INFO] [SIP] sip request received call_id=1d2d773c88754f52bda4b07a116980f3 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:56:55 [DEBUG] counter incremented key=invite_requests value=1
+2026-05-21 20:56:55 [INFO] [SIP] received invite call_id=1d2d773c88754f52bda4b07a116980f3 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:555@65000.65.cocobri.tel to_user=555 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:56:55 [INFO] [SIP] sip request processed call_id=1d2d773c88754f52bda4b07a116980f3 method=INVITE source=192.168.0.25:55795 latency=789.375µs
+2026-05-21 20:56:56 [INFO] [SIP] sip request received call_id=d0a9473d54d74ba2a6ffeb269e3fd356 method=INVITE source=192.168.0.25:55795
+2026-05-21 20:56:56 [DEBUG] counter incremented key=invite_requests value=2
+2026-05-21 20:56:56 [INFO] [SIP] received invite call_id=d0a9473d54d74ba2a6ffeb269e3fd356 from=sip:1001@65000.65.cocobri.tel from_user=1001 to=sip:666@65000.65.cocobri.tel to_user=666 contact=sip:1001@192.168.0.25:55795;ob source=192.168.0.25:55795 req_ip=192.168.0.25 req_port=55795
+2026-05-21 20:56:56 [INFO] [SIP] sip request processed call_id=d0a9473d54d74ba2a6ffeb269e3fd356 method=INVITE source=192.168.0.25:55795 latency=1.020667ms
