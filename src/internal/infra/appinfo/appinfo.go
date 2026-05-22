@@ -1,8 +1,8 @@
 package appinfo
 
 var (
-	Version    = "dev"
-	Commit     = "none"
+	Version = "dev"
+	Commit  = "none"
 	CommitDate = "unknown"
-	Service    = "cocobri-mvno-proxy"
+	Service = "cocobri-mvno-proxy"
 )

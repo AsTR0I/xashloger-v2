@@ -2,6 +2,8 @@ package memory
 
 import (
 	"sync"
+
+	"github.com/lazutotchkin/CocobriMVNOProxy/internal/domain/appinfo"
 )
 
 type AppInfoStore struct {
@@ -15,16 +17,16 @@ func NewAppInfoStore() *AppInfoStore {
 	}
 }
 
-func (s *AppInfoStore) Set(key, value string) {
+func (s *AppInfoStore) Set(key appinfo.Key, value string) {
 	s.mu.Lock()
 	defer s.mu.Unlock()
-	s.data[key] = value
+	s.data[string(key)] = value
 }
 
-func (s *AppInfoStore) Get(key string) (string, bool) {
+func (s *AppInfoStore) Get(key appinfo.Key) (string, bool) {
 	s.mu.RLock()
 	defer s.mu.RUnlock()
-	v, ok := s.data[key]
+	v, ok := s.data[string(key)]
 	return v, ok
 }
 

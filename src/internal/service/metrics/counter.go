@@ -7,19 +7,19 @@ import (
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/domain/port"
 )
 
-type Counter struct {
+type Service struct {
 	store  port.CounterStore
 	logger *slog.Logger
 }
 
-func NewCounter(store port.CounterStore, logger *slog.Logger) *Counter {
-	return &Counter{
+func New(store port.CounterStore, logger *slog.Logger) *Service {
+	return &Service{
 		store:  store,
 		logger: logger,
 	}
 }
 
-func (c *Counter) Inc(ctx context.Context, key string, delta int64) (int64, error) {
+func (c *Service) Inc(ctx context.Context, key string, delta int64) (int64, error) {
 	val, err := c.store.Inc(ctx, key, delta)
 
 	if err != nil {
@@ -38,6 +38,6 @@ func (c *Counter) Inc(ctx context.Context, key string, delta int64) (int64, erro
 	return val, nil
 }
 
-func (c *Counter) Get(ctx context.Context, key string) (int64, bool, error) {
+func (c *Service) Get(ctx context.Context, key string) (int64, bool, error) {
 	return c.store.Get(ctx, key)
 }

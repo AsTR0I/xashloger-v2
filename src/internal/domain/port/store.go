@@ -1,6 +1,8 @@
 package port
 
-import "context"
+import (
+	"context"
+)
 
 type Store interface {
 	Set(key string, value any)

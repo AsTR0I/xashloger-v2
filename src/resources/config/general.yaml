@@ -15,7 +15,7 @@ web:
 
 logging:
     log_level: "debug"
-    log_retention_days: 7
+    log_retention_days: 1
 
 mail:
     enabled: false

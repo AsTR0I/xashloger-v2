@@ -4,11 +4,16 @@ import (
 	"log/slog"
 	"os"
 	"path/filepath"
+	"time"
 
+	appinfodomain "github.com/lazutotchkin/CocobriMVNOProxy/internal/domain/appinfo"
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/config"
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/memory"
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/metrics"
+	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/store/memory"
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/logger"
+	appinfo "github.com/lazutotchkin/CocobriMVNOProxy/internal/service/appinfo"
+	"github.com/lazutotchkin/CocobriMVNOProxy/internal/service/metrics"
+	"github.com/lazutotchkin/CocobriMVNOProxy/internal/service/policies"
+	sharedappinfo "github.com/lazutotchkin/CocobriMVNOProxy/internal/shared/appinfo"
 	"github.com/lazutotchkin/CocobriMVNOProxy/internal/state"
 )
 
@@ -40,14 +45,22 @@ func New() (*App, error) {
 		return nil, err
 	}
 
-	counterStore := memory.NewCounterStore()
 	appInfoStore := memory.NewAppInfoStore()
+	counterStore := memory.NewCounterStore()
+	policyStore := memory.NewPolicyStore()
 
-	counterMetrics := metrics.NewCounter(counterStore, logger)
+	appInfoSvc := appinfo.New(appInfoStore, logger)
+	counterSvc := metrics.New(counterStore, logger)
+	policySvc := policies.New(policyStore, logger)
+
+	appInfoSvc.Set(appinfodomain.AppName, sharedappinfo.GetServiceName())
+	appInfoSvc.Set(appinfodomain.Version, sharedappinfo.GetVersion())
+	appInfoSvc.Set(appinfodomain.StartTime, time.Now().Format(time.RFC3339))
 
 	state := &state.AppState{
-		Counters: counterMetrics,
-		AppInfo:  appInfoStore,
+		AppInfo:  appInfoSvc,
+		Counters: counterSvc,
+		Policies: policySvc,
 	}
 
 	return &App{
