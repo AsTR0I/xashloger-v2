@@ -10,8 +10,8 @@ func (c *Config) Validate() error {
 	if err := c.Web.Validate(); err != nil {
 		return fmt.Errorf("web config validation failed: %w", err)
 	}
-	if err := c.SIP.Validate(); err != nil {
-		return fmt.Errorf("sip config validation failed: %w", err)
+	if err := c.HldsLog.Validate(); err != nil {
+		return fmt.Errorf("hlds config validation failed: %w", err)
 	}
 	if err := c.Logging.Validate(); err != nil {
 		return fmt.Errorf("logging config validation failed: %w", err)

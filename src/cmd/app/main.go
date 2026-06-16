@@ -4,13 +4,16 @@ import (
 	"context"
 	"os/signal"
 	"syscall"
+	"time"
 
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/bootstrap"
-	httptransport "github.com/lazutotchkin/CocobriMVNOProxy/internal/transport/http"
-	siptransport "github.com/lazutotchkin/CocobriMVNOProxy/internal/transport/sip"
+	"github.com/AsTR0I/xashloger-v2/internal/bootstrap"
+	hldstransport "github.com/AsTR0I/xashloger-v2/internal/transport/hldslogtransport"
+	httptransport "github.com/AsTR0I/xashloger-v2/internal/transport/http"
 )
 
 func main() {
+	time.Local = time.UTC
+
 	app, err := bootstrap.New()
 	if err != nil {
 		panic(err)
@@ -30,17 +33,19 @@ func main() {
 			app.Config.Web,
 			app.Logger,
 			app.State,
+			app.Handlers.PubHandler,
 		)
 
 		runtime.Add(httpServer)
 	}
 
-	sipServer := siptransport.New(
-		app.Config.SIP,
+	hldsServer := hldstransport.New(
+		app.Config.HldsLog,
 		app.Logger,
 		app.State,
+		app.Services.HLDSProcessor,
 	)
-	runtime.Add(sipServer)
+	runtime.Add(hldsServer)
 
 	if err := runtime.Run(ctx); err != nil {
 		panic(err)

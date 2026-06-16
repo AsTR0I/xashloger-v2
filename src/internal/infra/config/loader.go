@@ -125,11 +125,11 @@ func loadFromBytes(data []byte) (*Config, error) {
 }
 
 func applyDefaults(cfg *Config) {
-	if cfg.SIP.BindHost == "" {
-		cfg.SIP.BindHost = DefaultBindHost
+	if cfg.HldsLog.BindHost == "" {
+		cfg.HldsLog.BindHost = DefaultBindHost
 	}
-	if cfg.SIP.BindPort == 0 {
-		cfg.SIP.BindPort = DefaultBindPort
+	if cfg.HldsLog.BindPort == 0 {
+		cfg.HldsLog.BindPort = DefaultBindPort
 	}
 
 	if cfg.Logging.LogLevel == "" {
@@ -137,11 +137,6 @@ func applyDefaults(cfg *Config) {
 	}
 	if cfg.Logging.LogRetentionDays == 0 {
 		cfg.Logging.LogRetentionDays = DefaultLogRetentionDays
-	}
-
-	if cfg.SIP.OptionsEnabled == nil {
-		val := true
-		cfg.SIP.OptionsEnabled = &val
 	}
 
 	if cfg.Mail.Host == "" && cfg.Mail.Port == 0 {

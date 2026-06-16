@@ -3,7 +3,7 @@ package memory
 import (
 	"sync"
 
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/domain/appinfo"
+	"github.com/AsTR0I/xashloger-v2/internal/domain/appinfo"
 )
 
 type AppInfoStore struct {

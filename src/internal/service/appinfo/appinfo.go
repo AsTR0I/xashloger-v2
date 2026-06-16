@@ -3,8 +3,8 @@ package appinfo
 import (
 	"log/slog"
 
-	appinfo "github.com/lazutotchkin/CocobriMVNOProxy/internal/domain/appinfo"
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/domain/port"
+	appinfo "github.com/AsTR0I/xashloger-v2/internal/domain/appinfo"
+	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
 )
 
 type Service struct {

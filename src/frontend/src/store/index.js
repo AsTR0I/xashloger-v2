@@ -1,0 +1,15 @@
+import Vue from "vue";
+import Vuex from "vuex";
+
+import players from "./players";
+
+Vue.use(Vuex);
+
+export default new Vuex.Store({
+    // `strict mode` не должен использоваться в `production`!
+    strict: true,
+
+    modules: {
+        players,
+    },
+});

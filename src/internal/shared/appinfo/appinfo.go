@@ -1,6 +1,6 @@
 package appinfo
 
-import appinfodata "github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/appinfo"
+import appinfodata "github.com/AsTR0I/xashloger-v2/internal/infra/appinfo"
 
 func GetVersion() string {
 	return appinfodata.Version

@@ -3,7 +3,7 @@ package middleware
 import (
 	"github.com/gin-gonic/gin"
 
-	sharedrequestid "github.com/lazutotchkin/CocobriMVNOProxy/internal/shared/requestid"
+	sharedrequestid "github.com/AsTR0I/xashloger-v2/internal/shared/requestid"
 )
 
 const requestIDKey = "request_id"

@@ -4,7 +4,7 @@ import (
 	"context"
 	"log/slog"
 
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/domain/port"
+	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
 )
 
 type Service struct {

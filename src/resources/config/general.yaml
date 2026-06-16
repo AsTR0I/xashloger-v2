@@ -39,3 +39,8 @@ mail:
             - "test@cocobri.local"
             - "dev@cocobri.local"
         subject: "Cocobri MVNO Proxy exception"
+database:
+    dir: "data"
+    file: "hlds.db"
+    path: "data/hlds.db"
+    event-ttl: 30

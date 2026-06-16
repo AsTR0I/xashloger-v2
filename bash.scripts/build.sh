@@ -38,7 +38,7 @@ for PLATFORM in "${PLATFORMS[@]}"; do
         
         OUTPUT_PATH="${BIN_PATH}/${BIN_NAME}"
         echo "🚀 Compiling for ${PLATFORM}/${ARCH}..."  
-        (cd "$SRC_DIR" && GOOS=$PLATFORM GOARCH=$ARCH go build -o "$OUTPUT_PATH" -ldflags "-s -w -X github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/appinfo.Version=$VERSION -X github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/appinfo.Commit=$COMMIT -X github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/appinfo.CommitDate=$COMMIT_DATE" ./cmd/app)
+        (cd "$SRC_DIR" && GOOS=$PLATFORM GOARCH=$ARCH go build -o "$OUTPUT_PATH" -ldflags "-s -w -X github.com/AsTR0I/xashloger-v2/internal/infra/appinfo.Version=$VERSION -X github.com/AsTR0I/xashloger-v2/internal/infra/appinfo.Commit=$COMMIT -X github.com/AsTR0I/xashloger-v2/internal/infra/appinfo.CommitDate=$COMMIT_DATE" ./cmd/app)
 
         if [ $? -eq 0 ]; then
             echo "✅ Compilation finished: ${OUTPUT_PATH}"

@@ -5,7 +5,7 @@ import (
 
 	"github.com/gin-gonic/gin"
 
-	sharedip "github.com/lazutotchkin/CocobriMVNOProxy/internal/shared/ip"
+	sharedip "github.com/AsTR0I/xashloger-v2/internal/shared/ip"
 )
 
 func IPWhitelist(allowed []string) gin.HandlerFunc {

@@ -7,34 +7,52 @@ import (
 	"net/http"
 	"time"
 
+	"github.com/AsTR0I/xashloger-v2/internal/infra/config"
+	"github.com/AsTR0I/xashloger-v2/internal/state"
+	"github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/public"
+	"github.com/AsTR0I/xashloger-v2/internal/transport/http/middleware"
+	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/config"
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/state"
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/transport/http/middleware"
 )
 
 type Server struct {
 	cfg    config.WebConfig
 	logger *slog.Logger
 
-	engine *gin.Engine
-	server *http.Server
-	state  *state.AppState
+	engine        *gin.Engine
+	server        *http.Server
+	state         *state.AppState
+	publicHandler *public.Handler
 }
 
 func New(
 	cfg config.WebConfig,
 	logger *slog.Logger,
 	state *state.AppState,
+	publicHandler *public.Handler,
 ) *Server {
 	engine := gin.New()
+	gin.Logger()
+	gin.SetMode(gin.DebugMode)
 
 	s := &Server{
-		cfg:    cfg,
-		logger: logger.With(slog.String("component", "web")),
-		engine: engine,
-		state:  state,
+		cfg:           cfg,
+		logger:        logger.With(slog.String("component", "web")),
+		engine:        engine,
+		state:         state,
+		publicHandler: publicHandler,
 	}
+
+	s.engine.Use(cors.New(cors.Config{
+		AllowOrigins:     []string{"*"},
+		AllowMethods:     []string{"GET", "POST", "DELETE", "PUT", "HEAD", "OPTIONS"},
+		AllowHeaders:     []string{"Origin", "authorization", "content-type", "X-Requested-With"},
+		ExposeHeaders:    []string{"Content-Length"},
+		AllowCredentials: true,
+		MaxAge:           12 * time.Hour,
+	}))
+
+	s.engine.RedirectTrailingSlash = false
 
 	s.routes()
 	s.middleware()
@@ -47,7 +65,6 @@ func (s *Server) middleware() {
 		middleware.RequestID(),
 		middleware.Recover(s.logger),
 		middleware.Logging(s.logger),
-		middleware.IPWhitelist(s.cfg.AllowedIPv4),
 	)
 }
 

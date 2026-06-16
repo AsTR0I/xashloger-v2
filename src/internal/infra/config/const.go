@@ -8,7 +8,7 @@ var (
 
 const (
 	DefaultBindHost         = "0.0.0.0"
-	DefaultBindPort         = 5060
+	DefaultBindPort         = 20016
 	DefaultLogLevel         = "info"
 	DefaultLogRetentionDays = 7
 	DefaultCallTimeoutSec   = 30

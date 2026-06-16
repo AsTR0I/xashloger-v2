@@ -5,7 +5,7 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/lazutotchkin/CocobriMVNOProxy/internal/infra/config"
+	"github.com/AsTR0I/xashloger-v2/internal/infra/config"
 )
 
 func New(cfg *config.Config) (*slog.Logger, error) {
