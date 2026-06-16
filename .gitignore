@@ -14,4 +14,6 @@ node_modules
 data
 tmp
 udpClient.go
-src/data
+src/datasrc/data/*.db
+src/data/*.db-shm
+src/data/*.db-wal
