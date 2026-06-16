@@ -4,7 +4,6 @@ app:
     allowed_ipv4:
         # - "127.0.0.1"
     options_enabled: true
-    user_agent_name: "Cocobri MVNO Proxy"
 
 web:
     enabled: true
@@ -25,20 +24,20 @@ mail:
     password: ""
 
     from:
-        address: "noreply@cocobri.local"
-        name: "Cocobri MVNO Proxy"
+        address: "noreply@test.local"
+        name: "xashloger"
 
     to:
-        address: "dev@cocobri.local"
+        address: "dev@test.local"
         name: "dev"
 
     exception:
         enabled: false
-        from: "noreply@cocobri.local"
+        from: "noreply@test.local"
         to:
-            - "test@cocobri.local"
-            - "dev@cocobri.local"
-        subject: "Cocobri MVNO Proxy exception"
+            - "test@test.local"
+            - "dev@test.local"
+        subject: "xashloger exception"
 database:
     dir: "data"
     file: "hlds.db"

@@ -11,3 +11,6 @@ tmp
 vendor
 src/storage/*
 node_modules
+data
+tmp
+udpClient.go
