@@ -17,7 +17,7 @@ export default defineConfig({
         },
     },
     build: {
-        outDir: "../internal/transport/http/static/dist",
+        outDir: "../internal/pkg/http/static/dist",
         emptyOutDir: true,
         target: "es2017",
         minify: "terser",
@@ -37,7 +37,7 @@ export default defineConfig({
         },
     },
     prod: {
-        outDir: "../internal/transport/http/static/dist",
+        outDir: "../internal/pkg/http/static/dist",
         emptyOutDir: true,
         target: "es2017",
         minify: "terser",

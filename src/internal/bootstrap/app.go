@@ -17,6 +17,7 @@ import (
 	"github.com/AsTR0I/xashloger-v2/internal/infra/store/sqlite"
 	"github.com/AsTR0I/xashloger-v2/internal/pkg/http/handlers/private"
 	pub "github.com/AsTR0I/xashloger-v2/internal/pkg/http/handlers/public"
+	"github.com/AsTR0I/xashloger-v2/internal/pkg/logger"
 	"github.com/AsTR0I/xashloger-v2/internal/port"
 	appinfo "github.com/AsTR0I/xashloger-v2/internal/service/appinfo"
 	"github.com/AsTR0I/xashloger-v2/internal/service/cpuusage"
@@ -30,7 +31,6 @@ import (
 	"github.com/AsTR0I/xashloger-v2/internal/service/trackingservers"
 	sharedappinfo "github.com/AsTR0I/xashloger-v2/internal/shared/appinfo"
 	"github.com/AsTR0I/xashloger-v2/internal/state"
-	"github.com/AsTR0I/xashloger-v2/pkg/logger"
 )
 
 type App struct {

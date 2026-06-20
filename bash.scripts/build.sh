@@ -6,7 +6,7 @@ SRC_DIR="$ROOT_DIR/src"
 PUBLIC_DIR="$ROOT_DIR/public"
 BIN_DIR="$PUBLIC_DIR/bin"
 BUILD_DIR="$PUBLIC_DIR/builds"
-APP_NAME="mvnoProxy"
+APP_NAME="xashloger"
 COMMIT=$(git rev-parse --short HEAD)
 COMMIT_DATE=$(git log -1 --format=%cd --date=format:'%Y-%m-%d_%H:%M:%S')
 
