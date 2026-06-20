@@ -1,6 +1,7 @@
 package bootstrap
 
 import (
+	"context"
 	"errors"
 	"fmt"
 	"log/slog"
@@ -10,18 +11,24 @@ import (
 
 	appinfodomain "github.com/AsTR0I/xashloger-v2/internal/domain/appinfo"
 	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
+	"github.com/AsTR0I/xashloger-v2/internal/domain/trackingserver"
 	"github.com/AsTR0I/xashloger-v2/internal/infra/config"
+	rconinfra "github.com/AsTR0I/xashloger-v2/internal/infra/rcon"
 	"github.com/AsTR0I/xashloger-v2/internal/infra/store/memory"
 	"github.com/AsTR0I/xashloger-v2/internal/infra/store/sqlite"
 	"github.com/AsTR0I/xashloger-v2/internal/logger"
 	appinfo "github.com/AsTR0I/xashloger-v2/internal/service/appinfo"
+	"github.com/AsTR0I/xashloger-v2/internal/service/eventcleanup"
 	"github.com/AsTR0I/xashloger-v2/internal/service/hldslog"
 	"github.com/AsTR0I/xashloger-v2/internal/service/hldsparser"
 	"github.com/AsTR0I/xashloger-v2/internal/service/metrics"
 	"github.com/AsTR0I/xashloger-v2/internal/service/processor"
 	"github.com/AsTR0I/xashloger-v2/internal/service/query"
+	"github.com/AsTR0I/xashloger-v2/internal/service/rcon"
+	"github.com/AsTR0I/xashloger-v2/internal/service/trackingservers"
 	sharedappinfo "github.com/AsTR0I/xashloger-v2/internal/shared/appinfo"
 	"github.com/AsTR0I/xashloger-v2/internal/state"
+	"github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/private"
 	pub "github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/public"
 )
 
@@ -34,12 +41,16 @@ type App struct {
 }
 
 type Services struct {
-	HLDSProcessor port.Processor
-	Query         *query.Service
+	HLDSProcessor   port.Processor
+	Query           *query.Service
+	TrackingServers port.TrackingServersStore
+	EventCleanup    *eventcleanup.Service
+	RCON            *rcon.Service
 }
 
 type Handlers struct {
-	PubHandler *pub.Handler
+	PubHandler     *pub.Handler
+	PrivateHandler *private.Handler
 }
 
 func New() (*App, error) {
@@ -81,8 +92,19 @@ func New() (*App, error) {
 	appInfoStore := memory.NewAppInfoStore()
 	counterStore := memory.NewCounterStore()
 	logStore := sqlite.NewLogStore(db)
-	repoQueryStore := sqlite.NewQueryRepository(db)
+	trackingServerStore := memory.NewTrackingServersStore()
 
+	for _, s := range cfg.TrackingServers {
+		trackingServerStore.Upsert(context.Background(), trackingserver.TrackingServer{
+			ID:      s.Name + ":" + s.Addr,
+			Name:    s.Name,
+			Addr:    s.Addr,
+			Port:    s.Port,
+			Enabled: s.Enabled,
+		})
+	}
+
+	repoQueryStore := sqlite.NewQueryRepository(db)
 	parser := hldsparser.New()
 
 	appInfoSvc := appinfo.New(appInfoStore, logger)
@@ -91,6 +113,20 @@ func New() (*App, error) {
 	appInfoSvc.Set(appinfodomain.AppName, sharedappinfo.GetServiceName())
 	appInfoSvc.Set(appinfodomain.Version, sharedappinfo.GetVersion())
 	appInfoSvc.Set(appinfodomain.StartTime, time.Now().Format(time.RFC3339))
+
+	trackingServerService := trackingservers.New(trackingServerStore, logger)
+
+	cleanupSvc := eventcleanup.New(
+		logger,
+		repoQueryStore,
+		cfg.Database.EventTTL,
+	)
+
+	rconClient := rconinfra.NewUDPClient(2 * time.Second)
+	rconSvc := rcon.New(
+		rconClient,
+		logger,
+	)
 
 	state := &state.AppState{
 		AppInfo:  appInfoSvc,
@@ -101,6 +137,7 @@ func New() (*App, error) {
 		logger,
 		logStore,
 		repoQueryStore,
+		rconSvc,
 	)
 
 	hldsProcessorSvc := processor.New(
@@ -116,16 +153,27 @@ func New() (*App, error) {
 		querySvc,
 	)
 
+	privateHandler := private.New(
+		logger,
+		querySvc,
+		trackingServerService,
+		rconSvc,
+	)
+
 	return &App{
 		Config: cfg,
 		Logger: logger,
 		State:  state,
 		Services: &Services{
-			HLDSProcessor: hldsProcessorSvc,
-			Query:         querySvc,
+			HLDSProcessor:   hldsProcessorSvc,
+			Query:           querySvc,
+			TrackingServers: trackingServerService,
+			EventCleanup:    cleanupSvc,
+			RCON:            rconSvc,
 		},
 		Handlers: &Handlers{
-			PubHandler: publicHandler,
+			PubHandler:     publicHandler,
+			PrivateHandler: privateHandler,
 		},
 	}, nil
 }

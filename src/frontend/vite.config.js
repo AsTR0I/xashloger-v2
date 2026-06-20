@@ -13,7 +13,7 @@ export default defineConfig({
     },
     server: {
         proxy: {
-            "/v1": "http://localhost:8080",
+            api: "http://localhost:8080/api",
         },
     },
     build: {

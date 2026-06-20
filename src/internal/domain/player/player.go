@@ -19,3 +19,11 @@ type PlayerDTO struct {
 	Track       bool      `json:"track"`
 	AutoKick    bool      `json:"auto_kick"`
 }
+
+type RconPlayer struct {
+	ID     string `json:"id"`
+	Name   string `json:"name"`
+	IP     string `json:"ip_addr"`
+	Frags  int    `json:"frags"`
+	Deaths int    `json:"deaths"`
+}

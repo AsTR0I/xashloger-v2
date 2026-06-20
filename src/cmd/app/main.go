@@ -34,6 +34,7 @@ func main() {
 			app.Logger,
 			app.State,
 			app.Handlers.PubHandler,
+			app.Handlers.PrivateHandler,
 		)
 
 		runtime.Add(httpServer)
@@ -46,6 +47,8 @@ func main() {
 		app.Services.HLDSProcessor,
 	)
 	runtime.Add(hldsServer)
+
+	runtime.Add(app.Services.EventCleanup)
 
 	if err := runtime.Run(ctx); err != nil {
 		panic(err)

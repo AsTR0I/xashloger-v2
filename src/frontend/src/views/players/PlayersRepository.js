@@ -1,6 +1,7 @@
+import api from "@/api";
 export function fetchPlayers(params) {
-    return axios
-        .get(`api/v1/players`, { params })
+    return api
+        .get(`/v1/players`, { params })
         .then((response) => response.data)
         .catch((error) => {
             console.error("Error fetching players:", error);

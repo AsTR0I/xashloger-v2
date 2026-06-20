@@ -14,5 +14,5 @@ const (
 	DefaultCallTimeoutSec   = 30
 	DefaultWebBindHost      = "0.0.0.0"
 	DefaultWebBindPort      = 8080
-	DefaultUserAgentName    = "CocobriMVNOProxy/"
+	DefaultUserAgentName    = "xashlogerpsycho"
 )

@@ -17,7 +17,13 @@
 
             <v-toolbar-items class="hidden-sm-and-down">
                 <template v-for="(item, i) in items">
-                    <v-btn :key="i" v-if="!item.children" text :to="item.route">
+                    <v-btn
+                        :key="i"
+                        v-if="!item.children"
+                        text
+                        :to="item.route"
+                        exact
+                    >
                         <v-icon left v-if="item.icon">
                             {{ item.icon }}
                         </v-icon>
@@ -78,7 +84,12 @@ export default {
           //   icon: "",
           title: "Events",
           route: { name: "events" },
-        },],
+        },
+        {
+            title:"Admin",
+            route: {name: "admin"}
+        }
+    ],
         csrfToken:
             document
                 .querySelector('meta[name="csrf-token"]')

@@ -7,12 +7,16 @@ import (
 
 	"github.com/AsTR0I/xashloger-v2/internal/domain/hldslog"
 	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
+	"github.com/AsTR0I/xashloger-v2/internal/service/rcon"
+	"github.com/AsTR0I/xashloger-v2/internal/service/trackingservers"
 )
 
 type Service struct {
-	logger *slog.Logger
-	store  port.LogStore
-	repo   port.QueryRepository
+	logger  *slog.Logger
+	store   port.LogStore
+	repo    port.QueryRepository
+	rcon    *rcon.Service
+	servers *trackingservers.Service
 }
 
 type MiddlewareResult struct {
@@ -20,11 +24,12 @@ type MiddlewareResult struct {
 	Reason string
 }
 
-func New(logger *slog.Logger, store port.LogStore, repo port.QueryRepository) *Service {
+func New(logger *slog.Logger, store port.LogStore, repo port.QueryRepository, rcon *rcon.Service) *Service {
 	return &Service{
 		logger: logger.With(slog.String("component", "hldslog")),
 		store:  store,
 		repo:   repo,
+		rcon:   rcon,
 	}
 }
 
@@ -37,9 +42,33 @@ func (s *Service) Handle(
 	if err != nil {
 		return err
 	}
+
 	if !mwResult.Allow {
-		// todo go s.autoKick(ctx, mwResult.Reason)
-		return errors.New(mwResult.Reason)
+
+		player := log.Player
+		reason := mwResult.Reason
+		serverAddr := log.ServerIP
+
+		go func() {
+			bg := context.Background()
+
+			srv, err := s.servers.GetByServerAddr(bg, serverAddr)
+			if err != nil {
+				s.logger.Error("server resolve failed",
+					slog.String("err", err.Error()),
+				)
+				return
+			}
+
+			if err := s.rcon.Kick(bg, srv.Addr, srv.Password, player); err != nil {
+				s.logger.Error("rcon kick failed",
+					slog.String("err", err.Error()),
+					slog.String("player", player),
+				)
+			}
+		}()
+
+		return errors.New(reason)
 	}
 
 	switch log.Type {

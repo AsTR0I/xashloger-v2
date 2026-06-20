@@ -3,9 +3,12 @@ package sqlite
 import (
 	"context"
 	"fmt"
+	"log"
+	"strconv"
 	"strings"
 	"time"
 
+	"github.com/AsTR0I/xashloger-v2/internal/domain/event"
 	"github.com/AsTR0I/xashloger-v2/internal/domain/player"
 	"gorm.io/gorm"
 )
@@ -230,4 +233,119 @@ func (repo *QueryRepository) GetPlayer(
 		Track:       row.Track,
 		AutoKick:    row.AutoKick,
 	}, nil
+}
+
+func (repo *QueryRepository) ListEvents(
+	ctx context.Context,
+	limit int,
+	offset int,
+	searchFilter string,
+	serverFilter string,
+	typeFilter string,
+) ([]event.PublicEventDTO, int64, error) {
+	log.Printf("DEBUG: typeFilter=%q, serverFilter=%q, searchFilter=%q", typeFilter, serverFilter, searchFilter)
+	type EventWithNumber struct {
+		ID        string    `gorm:"column:id"`
+		Number    int64     `gorm:"column:number"`
+		Timestamp time.Time `gorm:"column:timestamp"`
+		Type      string    `gorm:"column:type"`
+		Player    string    `gorm:"column:player"`
+		PlayerID  string    `gorm:"column:player_id"`
+		SteamID   string    `gorm:"column:steam_id"`
+		Team      string    `gorm:"column:team"`
+		Target    string    `gorm:"column:target"`
+		Weapon    string    `gorm:"column:weapon"`
+		Message   string    `gorm:"column:message"`
+		ServerIP  string    `gorm:"column:server_ip"`
+		SourceIP  string    `gorm:"column:source_ip"`
+		TTL       time.Time `gorm:"column:ttl"`
+	}
+
+	baseQuery := repo.db.Debug().Model(&Event{})
+
+	if typeFilter != "" {
+		baseQuery = baseQuery.Where("type = ?", typeFilter)
+	}
+
+	if serverFilter != "" {
+		baseQuery = baseQuery.Where("server_ip = ?", strings.ToLower(strings.TrimSpace(serverFilter)))
+	}
+
+	if searchFilter != "" {
+		like := "%" + searchFilter + "%"
+		baseQuery = baseQuery.Where(
+			"LOWER(player) LIKE LOWER(?) OR LOWER(target) LIKE LOWER(?) OR LOWER(message) LIKE LOWER(?) OR source_ip LIKE ?",
+			like, like, like, like,
+		)
+	}
+
+	var total int64
+	if err := baseQuery.Count(&total).Error; err != nil {
+		return nil, 0, err
+	}
+
+	subQuery := baseQuery.Select(`
+		id,
+		timestamp,
+		type,
+		player,
+		player_id,
+		steam_id,
+		team,
+		target,
+		weapon,
+		message,
+		server_ip,
+		source_ip,
+		ttl,
+		ROW_NUMBER() OVER (ORDER BY timestamp DESC) as number
+	`)
+
+	var events []EventWithNumber
+	if err := repo.db.
+		Table("(?) as t", subQuery).
+		Where("number > ? AND number <= ?", offset, offset+limit).
+		Find(&events).
+		Error; err != nil {
+		return nil, 0, err
+	}
+
+	result := make([]event.PublicEventDTO, 0, len(events))
+	for _, e := range events {
+		result = append(result, event.PublicEventDTO{
+			ID:        strconv.FormatInt(e.Number, 10),
+			Timestamp: e.Timestamp,
+			Type:      e.Type,
+			Player:    e.Player,
+			PlayerID:  e.PlayerID,
+			SteamID:   e.SteamID,
+			Team:      e.Team,
+			Target:    e.Target,
+			Weapon:    e.Weapon,
+			Message:   e.Message,
+			ServerIP:  e.ServerIP,
+			SourceIP:  e.SourceIP,
+			TTL:       e.TTL,
+		})
+	}
+
+	return result, total, nil
+}
+func (r *QueryRepository) DeleteOlderThan(
+	ctx context.Context,
+	before time.Time,
+) (int64, error) {
+
+	result := r.db.
+		WithContext(ctx).
+		Exec(
+			"DELETE FROM events WHERE created_at < ?",
+			before,
+		)
+
+	if result.Error != nil {
+		return 0, result.Error
+	}
+
+	return result.RowsAffected, nil
 }

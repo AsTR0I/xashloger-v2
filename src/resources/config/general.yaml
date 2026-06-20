@@ -1,16 +1,40 @@
-app:
+hldslog:
     bind_host: "0.0.0.0"
-    bind_port: 5060
+    bind_port: 26015
     allowed_ipv4:
         # - "127.0.0.1"
-    options_enabled: true
-
+tracking-servers:
+    - name: "Stalkyard"
+      addr: "127.0.0.1"
+      port: 27015
+      rcon-password: "secret9"
+      enabled: true
+    - name: "Crossfire"
+      addr: "127.0.0.1"
+      port: 27016
+      rcon-password: "secret9"
+      enabled: true
+    - name: "Bounce"
+      addr: "127.0.0.1"
+      port: 27017
+      rcon-password: "secret9"
+      enabled: true
+    - name: "Origin Stalkyard"
+      addr: "91.240.36.175"
+      port: 27015
+      rcon-password: "secret9"
+      enabled: true
+    - name: "Origin Bounce"
+      addr: "91.240.36.175"
+      port: 27016
+      rcon-password: "secret9"
+      enabled: true
 web:
     enabled: true
     bind_host: "0.0.0.0"
     bind_port: 8080
     allowed_ipv4:
-        - "127.0.0.1"
+        # - "127.0.0.2"
 
 logging:
     log_level: "debug"
@@ -22,15 +46,12 @@ mail:
     port: 1025
     username: ""
     password: ""
-
     from:
         address: "noreply@test.local"
         name: "xashloger"
-
     to:
         address: "dev@test.local"
         name: "dev"
-
     exception:
         enabled: false
         from: "noreply@test.local"
@@ -38,8 +59,9 @@ mail:
             - "test@test.local"
             - "dev@test.local"
         subject: "xashloger exception"
+
 database:
     dir: "data"
-    file: "hlds.db"
+    name: "hlds.db"
     path: "data/hlds.db"
-    event-ttl: 30
+    event-ttl: 2

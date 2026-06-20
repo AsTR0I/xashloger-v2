@@ -26,12 +26,11 @@ func colorizeComponent(component string) string {
 
 	switch component {
 
-	case "SIP":
+	case "HLDSLOG":
 		return "\033[34m" + component + reset
 
 	case "WEB":
 		return "\033[35m" + component + reset
-
 	default:
 		return component
 	}

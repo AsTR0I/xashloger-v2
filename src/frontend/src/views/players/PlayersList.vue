@@ -5,7 +5,7 @@
                 <h1 class="headline font-weight-medium">Players</h1>
             </v-col>
             <v-col class="grey--text">
-                {{ players.meta.total }}
+                {{ players.meta.total || 0}}
             </v-col>
             <v-spacer />
 
@@ -21,14 +21,14 @@
                 <v-row class="my-0">
                     <v-col cols="12" md="8" class="py-0">
                         <v-text-field
-                            :value="filter.search"
+                            v-model="filter.search"
                             label="Player"
                             clearable
+                            :disabled="loading"
                             @input="updateFilterSearch"
                         />
                     </v-col>
                     <v-col cols="12" md="4" class="py-0">
-                        <!-- тут пока-что просто заглушка -->
                         <v-select
                             :value="period"
                             :items="periods"

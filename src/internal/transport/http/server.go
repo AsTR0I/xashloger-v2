@@ -9,6 +9,7 @@ import (
 
 	"github.com/AsTR0I/xashloger-v2/internal/infra/config"
 	"github.com/AsTR0I/xashloger-v2/internal/state"
+	"github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/private"
 	"github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/public"
 	"github.com/AsTR0I/xashloger-v2/internal/transport/http/middleware"
 	"github.com/gin-contrib/cors"
@@ -19,10 +20,11 @@ type Server struct {
 	cfg    config.WebConfig
 	logger *slog.Logger
 
-	engine        *gin.Engine
-	server        *http.Server
-	state         *state.AppState
-	publicHandler *public.Handler
+	engine         *gin.Engine
+	server         *http.Server
+	state          *state.AppState
+	publicHandler  *public.Handler
+	privateHandler *private.Handler
 }
 
 func New(
@@ -30,23 +32,27 @@ func New(
 	logger *slog.Logger,
 	state *state.AppState,
 	publicHandler *public.Handler,
+	privateHandler *private.Handler,
+
 ) *Server {
+	logger.Debug("web cgf", slog.AnyValue(cfg))
 	engine := gin.New()
 	gin.Logger()
 	gin.SetMode(gin.DebugMode)
 
 	s := &Server{
-		cfg:           cfg,
-		logger:        logger.With(slog.String("component", "web")),
-		engine:        engine,
-		state:         state,
-		publicHandler: publicHandler,
+		cfg:            cfg,
+		logger:         logger.With(slog.String("component", "web")),
+		engine:         engine,
+		state:          state,
+		publicHandler:  publicHandler,
+		privateHandler: privateHandler,
 	}
 
 	s.engine.Use(cors.New(cors.Config{
 		AllowOrigins:     []string{"*"},
 		AllowMethods:     []string{"GET", "POST", "DELETE", "PUT", "HEAD", "OPTIONS"},
-		AllowHeaders:     []string{"Origin", "authorization", "content-type", "X-Requested-With"},
+		AllowHeaders:     []string{"Origin", "authorization", "content-type"},
 		ExposeHeaders:    []string{"Content-Length"},
 		AllowCredentials: true,
 		MaxAge:           12 * time.Hour,

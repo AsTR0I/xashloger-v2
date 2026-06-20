@@ -5,11 +5,11 @@
  */
 
 import Vue from "vue";
-import axios from "axios";
 import router from "./router";
 import store from "./store";
 import _ from "lodash";
-
+import api from "./api";
+import adminapi from "./adminapi";
 // Vuetify
 import Vuetify from "vuetify";
 import en from "vuetify/es5/locale/en";
@@ -17,12 +17,18 @@ import "./assets/app.css";
 import "./assets/checkbox.css";
 import "vuetify/dist/vuetify.min.css";
 
+// Moment JS
+import moment from "moment";
+
 Vue.use(Vuetify);
 
 window.Vue = Vue;
 window._ = _;
-window.axios = axios;
-window.axios.defaults.headers.common["X-Requested-With"] = "XMLHttpRequest";
+window.axios = api;
+window.adminapi = adminapi;
+
+moment.locale("ru");
+window.moment = moment;
 
 import AppComponent from "./App.vue";
 Vue.component("app-component", AppComponent);

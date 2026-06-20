@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+    xashloger:
+        image: ubuntu
+        environment:
+            - TZ=UTC
+        build:
+            context: .
+            dockerfile: Dockerfile
+        container_name: xashloger_app
+        restart: unless-stopped
+        ports:
+            - "8080:8080"
+            - "27015:27015/udp"
+        volumes:
+            - ./configs:/app/configs
+            - ./data:/app/data
+            - ./storage:/app/storage

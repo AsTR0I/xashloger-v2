@@ -17,3 +17,4 @@ udpClient.go
 src/datasrc/data/*.db
 src/data/*.db-shm
 src/data/*.db-wal
+src/data/hlds.*

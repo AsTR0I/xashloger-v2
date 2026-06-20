@@ -3,6 +3,7 @@ package port
 import (
 	"context"
 
+	"github.com/AsTR0I/xashloger-v2/internal/domain/event"
 	"github.com/AsTR0I/xashloger-v2/internal/domain/player"
 )
 
@@ -16,4 +17,7 @@ type QueryRepository interface {
 		ctx context.Context,
 		name string,
 	) (*player.PlayerDTO, error)
+	ListEvents(ctx context.Context, limit, offset int, searchFilter string,
+		serverFilter string,
+		typeFilter string) ([]event.PublicEventDTO, int64, error)
 }

@@ -12,6 +12,11 @@ func (s *Server) routes() {
 	// static assets
 	s.engine.StaticFS("/assets", static.AssetsFS())
 
+	s.engine.Use(func(c *gin.Context) {
+		c.Set("allowed_ips", s.cfg.AllowedIPv4)
+		c.Next()
+	})
+
 	// API / backend routes
 	s.publicRoutes()
 	s.adminRoutes()
@@ -41,6 +46,7 @@ func (s *Server) routes() {
 func (s *Server) publicRoutes() {
 	api := s.engine.Group("/api/v1")
 	api.GET("/players", s.publicHandler.ListPlayers)
+	api.GET("/check-ip", s.publicHandler.CheckIp)
 	api.GET("/ping", func(c *gin.Context) {
 		c.JSON(200, gin.H{"ok": true})
 	})
@@ -53,13 +59,10 @@ func (s *Server) adminRoutes() {
 		middleware.IPWhitelist(s.cfg.AllowedIPv4),
 	)
 
-	// admin.GET("/health", s.adminHealth)
+	admin.GET("/events", s.privateHandler.ListEvents)
+	admin.GET("/servers-select", s.privateHandler.SelectTrackingServers)
+	admin.GET("/servers-statuses", s.privateHandler.ServersStatus)
 
-	// admin.GET("/players", s.adminPlayers)
-
-	// admin.POST("/filters", s.createFilter)
-	// admin.DELETE("/filters/:id", s.deleteFilter)
-
-	// admin.POST("/blacklist", s.createBlacklist)
-	// admin.DELETE("/blacklist/:id", s.deleteBlacklist)
+	system := admin.Group("system")
+	system.GET("mem-usage", s.privateHandler.MemoryUsage)
 }
