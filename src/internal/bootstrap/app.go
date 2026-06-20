@@ -100,11 +100,12 @@ func New() (*App, error) {
 
 	for _, s := range cfg.TrackingServers {
 		trackingServerStore.Upsert(context.Background(), trackingserver.TrackingServer{
-			ID:      s.Name + ":" + s.Addr,
-			Name:    s.Name,
-			Addr:    s.Addr,
-			Port:    s.Port,
-			Enabled: s.Enabled,
+			ID:       s.Name + ":" + s.Addr,
+			Name:     s.Name,
+			Addr:     s.Addr,
+			Port:     s.Port,
+			Password: s.RconPassword,
+			Enabled:  s.Enabled,
 		})
 	}
 

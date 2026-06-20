@@ -3,13 +3,16 @@ package private
 import (
 	"fmt"
 	"log/slog"
+	"sort"
+	"strconv"
+	"strings"
 	"sync"
 
 	"github.com/AsTR0I/xashloger-v2/internal/domain/trackingserver"
 	"github.com/gin-gonic/gin"
 )
 
-func (h *Handler) ServersStatus(c *gin.Context) {
+func (h *Handler) ServerStatus(c *gin.Context) {
 	ctx := c.Request.Context()
 
 	servers := h.trackingservers.Enabled(ctx)
@@ -54,7 +57,39 @@ func (h *Handler) ServersStatus(c *gin.Context) {
 		options = make([]map[string]any, 0)
 	}
 
+	if len(options) > 1 {
+		sort.Slice(options, func(i, j int) bool {
+			addrI, _ := options[i]["addr"].(string)
+			addrJ, _ := options[j]["addr"].(string)
+
+			ipI, portI := splitAddr(addrI)
+			ipJ, portJ := splitAddr(addrJ)
+
+			if ipI != ipJ {
+				return ipI < ipJ
+			}
+
+			return portI < portJ
+		})
+	}
+
 	c.JSON(200, gin.H{
 		"data": options,
 	})
+}
+
+func splitAddr(addr string) (string, int) {
+	lastColon := strings.LastIndex(addr, ":")
+	if lastColon == -1 {
+		return addr, 0
+	}
+
+	ip := addr[:lastColon]
+	portStr := addr[lastColon+1:]
+	port, err := strconv.Atoi(portStr)
+	if err != nil {
+		return ip, 0
+	}
+
+	return ip, port
 }

@@ -12,11 +12,12 @@
             </div>
         </v-card-title>
 
-        <pie-chart
-            style="height: 250px"
-            :options="options"
-            :chart-data="chartData"
-        />
+        <pie-chart :options="options" :chart-data="chartData" />
+
+        <v-card-text class="pt-2 text-center">
+            <strong>Used:</strong> {{ usedMb }} MB / <strong>Free:</strong>
+            {{ freeMb }} MB
+        </v-card-text>
     </v-card>
 </template>
 
@@ -27,18 +28,28 @@ const options = {
   responsive: true,
   maintainAspectRatio: false,
   legend: {
-    position: 'bottom'
-  },
-  scales: {
-    xAxes: [{
-      gridLines: {
-        display: false
+    position: 'bottom',
+    labels: {
+      padding: 20,
+      font: {
+        size: 14
       }
-    }],
-    yAxes: [{
-      display: true
-    }]
-  }
+    }
+  },
+  tooltips: {
+    callbacks: {
+      label: function(tooltipItem, data) {
+        const dataset = data.datasets[tooltipItem.datasetIndex]
+        const value = dataset.data[tooltipItem.index]
+        const total = dataset.data.reduce((a, b) => a + b, 0)
+        const percentage = ((value / total) * 100).toFixed(1)
+        const label = data.labels[tooltipItem.index]
+        return `${label}: ${value} MB (${percentage}%)`
+      }
+    },
+    bodyFontSize: 16,
+    titleFontSize: 0
+  },
 }
 
 export default {
@@ -52,6 +63,8 @@ export default {
         datasets: [],
 		    total: 0
       },
+      usedMb: 0,
+      freeMb: 0,
       loading: false
     }
   },
@@ -75,6 +88,11 @@ export default {
       window.adminapi.get('/v1/system/mem-usage')
         .then(response => {
           let data = response.data
+
+          this.usedMb = data.used_mb
+          this.freeMb = data.free_mb
+
+
           this.chartData = {
             labels: ["Used", "Free"],
             datasets: [

@@ -61,9 +61,9 @@ func (s *Server) adminRoutes() {
 
 	admin.GET("/events", s.privateHandler.ListEvents)
 	admin.GET("/servers-select", s.privateHandler.SelectTrackingServers)
-	admin.GET("/servers-statuses", s.privateHandler.ServersStatus)
 
 	system := admin.Group("system")
 	system.GET("mem-usage", s.privateHandler.MemoryUsage)
 	system.GET("cpu-usage", s.privateHandler.CpuUsage)
+	system.GET("server-status", s.privateHandler.ServerStatus)
 }

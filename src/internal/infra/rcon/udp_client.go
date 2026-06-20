@@ -24,13 +24,20 @@ func (c *UDPClient) Exec(
 	cmd string,
 ) (string, error) {
 
+	fmt.Printf(
+		"addr=%s password='%s' cmd='%s'\n",
+		addr,
+		password,
+		cmd,
+	)
+
 	conn, err := net.DialTimeout("udp", addr, c.timeout)
 	if err != nil {
 		return "", err
 	}
 	defer conn.Close()
 
-	_ = conn.SetDeadline(time.Now().Add(c.timeout))
+	_ = conn.SetReadDeadline(time.Now().Add(c.timeout))
 
 	payload := fmt.Sprintf("\xff\xff\xff\xffrcon %s %s\n", password, cmd)
 	if _, err := conn.Write([]byte(payload)); err != nil {
