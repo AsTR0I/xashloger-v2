@@ -36,10 +36,10 @@ func (p *Processor) Process(
 	addr *net.UDPAddr,
 	data []byte,
 ) error {
-
+	serverIp := addr.String()
 	p.logger.Info(
 		"log received",
-		slog.String("from", addr.String()),
+		slog.String("from", serverIp),
 		slog.String("message", string(data)),
 	)
 
@@ -48,7 +48,7 @@ func (p *Processor) Process(
 	// parsing
 	raw := string(data)
 
-	logEntry, err := p.parser.Parse(raw)
+	logEntry, err := p.parser.Parse(raw, serverIp)
 	if err != nil {
 		return err
 	}

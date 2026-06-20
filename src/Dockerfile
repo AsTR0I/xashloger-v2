@@ -18,6 +18,6 @@ COPY --from=builder /app/resources ./resources
 
 RUN mkdir -p resources/config data storage
 EXPOSE 8080
-EXPOSE 27015/udp
+EXPOSE 21001/udp
 
 CMD ["./xashloger"]

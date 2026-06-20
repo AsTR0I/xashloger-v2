@@ -5,7 +5,7 @@ import (
 	"log/slog"
 	"time"
 
-	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
+	"github.com/AsTR0I/xashloger-v2/internal/port"
 )
 
 type Service struct {

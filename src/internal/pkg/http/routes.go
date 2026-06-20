@@ -3,8 +3,8 @@ package httptransport
 import (
 	"strings"
 
-	"github.com/AsTR0I/xashloger-v2/internal/transport/http/middleware"
-	"github.com/AsTR0I/xashloger-v2/internal/transport/http/static"
+	"github.com/AsTR0I/xashloger-v2/internal/pkg/http/middleware"
+	"github.com/AsTR0I/xashloger-v2/internal/pkg/http/static"
 	"github.com/gin-gonic/gin"
 )
 
@@ -65,4 +65,5 @@ func (s *Server) adminRoutes() {
 
 	system := admin.Group("system")
 	system.GET("mem-usage", s.privateHandler.MemoryUsage)
+	system.GET("cpu-usage", s.privateHandler.CpuUsage)
 }

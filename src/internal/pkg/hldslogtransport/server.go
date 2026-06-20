@@ -8,8 +8,8 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
 	"github.com/AsTR0I/xashloger-v2/internal/infra/config"
+	"github.com/AsTR0I/xashloger-v2/internal/port"
 	"github.com/AsTR0I/xashloger-v2/internal/state"
 )
 

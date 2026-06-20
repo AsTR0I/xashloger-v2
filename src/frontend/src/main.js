@@ -47,8 +47,8 @@ new Vue({
         theme: {
             themes: {
                 light: {
-                    primary: "#1976D2",
-                    secondary: "#424242",
+                    primary: "#1e2939",
+                    secondary: "#1976D2",
                     accent: "#82B1FF",
                     error: "#FF5252",
                     info: "#2196F3",

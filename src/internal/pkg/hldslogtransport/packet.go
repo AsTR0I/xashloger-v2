@@ -5,7 +5,7 @@ import (
 	"net"
 	"sync"
 
-	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
+	"github.com/AsTR0I/xashloger-v2/internal/port"
 )
 
 const maxPacketSize = 4096 * 2

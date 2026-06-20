@@ -12,7 +12,7 @@ services:
         restart: unless-stopped
         ports:
             - "8080:8080"
-            - "27015:27015/udp"
+            - "21001:21001/udp"
         volumes:
             - ./configs:/app/configs
             - ./data:/app/data

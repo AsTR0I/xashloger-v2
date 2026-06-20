@@ -44,7 +44,7 @@ func New() *Parser {
 	return &Parser{}
 }
 
-func (p *Parser) Parse(raw string) (*hldslog.Log, error) {
+func (p *Parser) Parse(raw string, serverIp string) (*hldslog.Log, error) {
 	line := strings.TrimPrefix(raw, "L ")
 	line = strings.TrimSpace(line)
 
@@ -124,6 +124,8 @@ func (p *Parser) Parse(raw string) (*hldslog.Log, error) {
 	}
 	entry.Timestamp = ts
 	entry.Player = normalizeNickname(entry.Player)
+	entry.ServerIP = serverIp
+
 	return &entry, nil
 }
 

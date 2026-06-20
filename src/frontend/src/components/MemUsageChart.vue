@@ -57,6 +57,12 @@ export default {
   },
 
   computed: {
+    usedColor() {
+      return this.$vuetify.theme.themes.light.error;
+    },
+    freeColor() {
+      return this.$vuetify.theme.themes.light.secondary;
+    }
   },
 
   created() {
@@ -75,8 +81,8 @@ export default {
                 {
                     data: [data.used_mb, data.free_mb],
                     backgroundColor: [
-                        "#F44336",
-                        "#1976D2",
+                        this.usedColor,
+                        this.freeColor,
                     ],
                     borderWidth: 1,
                 },

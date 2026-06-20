@@ -7,8 +7,8 @@ import (
 	"time"
 
 	"github.com/AsTR0I/xashloger-v2/internal/bootstrap"
-	hldstransport "github.com/AsTR0I/xashloger-v2/internal/transport/hldslogtransport"
-	httptransport "github.com/AsTR0I/xashloger-v2/internal/transport/http"
+	hldstransport "github.com/AsTR0I/xashloger-v2/internal/pkg/hldslogtransport"
+	httptransport "github.com/AsTR0I/xashloger-v2/internal/pkg/http"
 )
 
 func main() {
@@ -49,6 +49,7 @@ func main() {
 	runtime.Add(hldsServer)
 
 	runtime.Add(app.Services.EventCleanup)
+	runtime.Add(app.Services.CpuUsage)
 
 	if err := runtime.Run(ctx); err != nil {
 		panic(err)

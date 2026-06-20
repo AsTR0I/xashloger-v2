@@ -8,10 +8,10 @@ import (
 	"time"
 
 	"github.com/AsTR0I/xashloger-v2/internal/infra/config"
+	"github.com/AsTR0I/xashloger-v2/internal/pkg/http/handlers/private"
+	"github.com/AsTR0I/xashloger-v2/internal/pkg/http/handlers/public"
+	"github.com/AsTR0I/xashloger-v2/internal/pkg/http/middleware"
 	"github.com/AsTR0I/xashloger-v2/internal/state"
-	"github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/private"
-	"github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/public"
-	"github.com/AsTR0I/xashloger-v2/internal/transport/http/middleware"
 	"github.com/gin-contrib/cors"
 	"github.com/gin-gonic/gin"
 )

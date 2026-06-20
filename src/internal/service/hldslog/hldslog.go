@@ -6,7 +6,7 @@ import (
 	"log/slog"
 
 	"github.com/AsTR0I/xashloger-v2/internal/domain/hldslog"
-	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
+	"github.com/AsTR0I/xashloger-v2/internal/port"
 	"github.com/AsTR0I/xashloger-v2/internal/service/rcon"
 	"github.com/AsTR0I/xashloger-v2/internal/service/trackingservers"
 )

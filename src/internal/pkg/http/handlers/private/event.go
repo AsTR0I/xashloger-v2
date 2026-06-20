@@ -3,7 +3,7 @@ package private
 import (
 	"strconv"
 
-	"github.com/AsTR0I/xashloger-v2/internal/transport/http/response"
+	"github.com/AsTR0I/xashloger-v2/internal/pkg/http/response"
 	"github.com/gin-gonic/gin"
 )
 

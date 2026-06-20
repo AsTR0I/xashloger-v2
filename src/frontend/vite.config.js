@@ -36,6 +36,26 @@ export default defineConfig({
             },
         },
     },
+    prod: {
+        outDir: "../internal/transport/http/static/dist",
+        emptyOutDir: true,
+        target: "es2017",
+        minify: "terser",
+        terserOptions: {
+            compress: {
+                drop_console: false,
+            },
+        },
+        rollupOptions: {
+            output: {
+                manualChunks: {
+                    vendor: ["vue", "vue-router", "vuex"],
+                    vuetify: ["vuetify"],
+                    utils: ["axios", "moment", "query-string"],
+                },
+            },
+        },
+    },
     optimizeDeps: {
         include: [
             "vue",

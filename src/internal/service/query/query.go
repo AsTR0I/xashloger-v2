@@ -6,7 +6,7 @@ import (
 
 	"github.com/AsTR0I/xashloger-v2/internal/domain/event"
 	"github.com/AsTR0I/xashloger-v2/internal/domain/player"
-	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
+	"github.com/AsTR0I/xashloger-v2/internal/port"
 	sharedip "github.com/AsTR0I/xashloger-v2/internal/shared/ip"
 	"github.com/gin-gonic/gin"
 )

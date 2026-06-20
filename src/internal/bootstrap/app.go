@@ -10,14 +10,16 @@ import (
 	"time"
 
 	appinfodomain "github.com/AsTR0I/xashloger-v2/internal/domain/appinfo"
-	"github.com/AsTR0I/xashloger-v2/internal/domain/port"
 	"github.com/AsTR0I/xashloger-v2/internal/domain/trackingserver"
 	"github.com/AsTR0I/xashloger-v2/internal/infra/config"
 	rconinfra "github.com/AsTR0I/xashloger-v2/internal/infra/rcon"
 	"github.com/AsTR0I/xashloger-v2/internal/infra/store/memory"
 	"github.com/AsTR0I/xashloger-v2/internal/infra/store/sqlite"
-	"github.com/AsTR0I/xashloger-v2/internal/logger"
+	"github.com/AsTR0I/xashloger-v2/internal/pkg/http/handlers/private"
+	pub "github.com/AsTR0I/xashloger-v2/internal/pkg/http/handlers/public"
+	"github.com/AsTR0I/xashloger-v2/internal/port"
 	appinfo "github.com/AsTR0I/xashloger-v2/internal/service/appinfo"
+	"github.com/AsTR0I/xashloger-v2/internal/service/cpuusage"
 	"github.com/AsTR0I/xashloger-v2/internal/service/eventcleanup"
 	"github.com/AsTR0I/xashloger-v2/internal/service/hldslog"
 	"github.com/AsTR0I/xashloger-v2/internal/service/hldsparser"
@@ -28,8 +30,7 @@ import (
 	"github.com/AsTR0I/xashloger-v2/internal/service/trackingservers"
 	sharedappinfo "github.com/AsTR0I/xashloger-v2/internal/shared/appinfo"
 	"github.com/AsTR0I/xashloger-v2/internal/state"
-	"github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/private"
-	pub "github.com/AsTR0I/xashloger-v2/internal/transport/http/handlers/public"
+	"github.com/AsTR0I/xashloger-v2/pkg/logger"
 )
 
 type App struct {
@@ -46,6 +47,7 @@ type Services struct {
 	TrackingServers port.TrackingServersStore
 	EventCleanup    *eventcleanup.Service
 	RCON            *rcon.Service
+	CpuUsage        *cpuusage.Service
 }
 
 type Handlers struct {
@@ -91,7 +93,9 @@ func New() (*App, error) {
 
 	appInfoStore := memory.NewAppInfoStore()
 	counterStore := memory.NewCounterStore()
-	logStore := sqlite.NewLogStore(db)
+	cpuUsageStore := memory.NewCpuUsageStore()
+
+	logStore := sqlite.NewLogStore(db, cfg.Database.EventTTL)
 	trackingServerStore := memory.NewTrackingServersStore()
 
 	for _, s := range cfg.TrackingServers {
@@ -128,6 +132,11 @@ func New() (*App, error) {
 		logger,
 	)
 
+	cpuUsageSvc := cpuusage.New(
+		cpuUsageStore,
+		logger,
+	)
+
 	state := &state.AppState{
 		AppInfo:  appInfoSvc,
 		Counters: counterSvc,
@@ -158,6 +167,7 @@ func New() (*App, error) {
 		querySvc,
 		trackingServerService,
 		rconSvc,
+		cpuUsageSvc,
 	)
 
 	return &App{
@@ -170,6 +180,7 @@ func New() (*App, error) {
 			TrackingServers: trackingServerService,
 			EventCleanup:    cleanupSvc,
 			RCON:            rconSvc,
+			CpuUsage:        cpuUsageSvc,
 		},
 		Handlers: &Handlers{
 			PubHandler:     publicHandler,

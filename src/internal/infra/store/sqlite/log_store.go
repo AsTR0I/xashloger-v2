@@ -10,12 +10,14 @@ import (
 )
 
 type LogStore struct {
-	db *gorm.DB
+	db  *gorm.DB
+	ttl time.Duration
 }
 
-func NewLogStore(db *gorm.DB) *LogStore {
+func NewLogStore(db *gorm.DB, ttlDays int) *LogStore {
 	return &LogStore{
-		db: db,
+		db:  db,
+		ttl: time.Duration(ttlDays) * 24 * time.Hour,
 	}
 }
 
@@ -41,7 +43,7 @@ func (s *LogStore) Save(
 		Raw:       log.Raw,
 		ServerIP:  log.ServerIP,
 		SourceIP:  log.SourceIP,
-		TTL:       time.Now().Add(time.Duration(48) * time.Hour).UTC(),
+		TTL:       time.Now().Add(s.ttl).UTC(),
 		CreatedAt: time.Now().UTC(),
 	}
 
